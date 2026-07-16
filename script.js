@@ -1,0 +1,6 @@
+const toggle=document.querySelector('.nav-toggle');const nav=document.querySelector('#main-nav');
+if(toggle&&nav){toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open)});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false')}));}
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduced){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in-view');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const hero=document.querySelector('.desk-hero');if(hero){const objects=[...hero.querySelectorAll('[data-depth]')];hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;objects.forEach(o=>{const d=parseFloat(o.dataset.depth||.1);o.style.translate=`${x*d*42}px ${y*d*30}px`})});hero.addEventListener('pointerleave',()=>objects.forEach(o=>o.style.translate='0 0'));}}
+else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in-view'));

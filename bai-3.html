@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Thử nghiệm prompt cơ bản, cải tiến và nâng cao cho ba tác vụ: tóm tắt, giải thích khái niệm và tạo câu hỏi ôn tập." name="description"/><title>Bài 3: Viết prompt hiệu quả cho các tác vụ học tập — Dương Thị Cẩm Ly</title><link href="assets/thumbs/ulis-logo.jpg" rel="icon"/><link href="styles.css" rel="stylesheet"/></head><body class="detail-3 article-page article-3">
+<a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+<header class="site-header">
+<a aria-label="Trang chủ portfolio" class="brand" href="index.html"><span class="brand-mark">CL</span><span><b>Dương Thị Cẩm Ly</b><small>language · culture · digital</small></span></a>
+<button aria-controls="main-nav" aria-expanded="false" class="nav-toggle" type="button"><span></span><span></span><span></span><span class="sr-only">Mở menu</span></button>
+<nav aria-label="Điều hướng chính" id="main-nav">
+<a href="index.html#gioi-thieu">Giới thiệu</a><a href="index.html#bai-tap">Bài tập</a><a href="index.html#tong-ket">Tổng kết</a><a href="index.html#lien-he">Liên hệ</a>
+</nav>
+</header>
+<main id="main">
+<section class="article-hero">
+<div class="article-count">03</div><div><small>Prompt engineering</small><h1>Viết prompt hiệu quả cho các tác vụ học tập</h1><p>Thử nghiệm prompt cơ bản, cải tiến và nâng cao cho ba tác vụ: tóm tắt, giải thích khái niệm và tạo câu hỏi ôn tập.</p></div>
+<a class="back-link" href="index.html#bai-tap">← Danh sách bài tập</a>
+</section>
+<div class="article-shell">
+<aside class="article-aside"><div class="aside-sticky"><b>Bài 3/6</b><span>Dương Thị Cẩm Ly</span><span>MSSV 25040842</span><nav aria-label="Mục lục bài tập" class="article-toc"><a class="toc-main" href="#i.-mục-tiêu">I. Mục tiêu</a><a class="toc-main" href="#ii.-nội-dung-thực-hiện">II. Nội dung thực hiện</a><a class="toc-main" href="#ii.-xây-dựng-prompt-và-bảng-so-sánh">II. XÂY DỰNG PROMPT VÀ BẢNG SO SÁNH</a><a class="toc-main" href="#iv.-phân-tích">IV. Phân tích</a><a class="toc-main" href="#v.-nguyên-tắc-và-mẹo-viết-prompt-hiệu-quả">V. Nguyên tắc và mẹo viết Prompt hiệu quả</a><a class="toc-main" href="#vi.-kết-luận">VI. Kết luận</a><a class="toc-main" href="#vii.-minh-chứng">VII. Minh chứng</a></nav><div class="aside-pages"><a href="bai-2.html">← Bài trước</a><a href="bai-4.html">Bài tiếp →</a></div></div></aside>
+<article class="doc-body has-cover">
+
+
+
+
+
+
+
+
+
+
+<h1 id="i.-mục-tiêu"><strong>I. Mục tiêu</strong></h1>
+<p>Sự phát triển mạnh mẽ của trí tuệ nhân tạo (AI), đặc biệt là các mô
+hình ngôn ngữ lớn như ChatGPT, đã mở ra nhiều cơ hội hỗ trợ học tập cho
+sinh viên. Tuy nhiên, hiệu quả của AI phụ thuộc rất lớn vào cách người
+dùng đặt câu lệnh (Prompt). Prompt Engineering là kỹ năng giúp người học
+giao tiếp hiệu quả với AI để nhận được kết quả chính xác, đầy đủ và phù
+hợp với mục tiêu.</p>
+<p>Trong báo cáo này, em tiến hành thử nghiệm ba tác vụ học tập phổ biến
+với ba mức độ Prompt khác nhau nhằm đánh giá sự khác biệt về chất lượng
+kết quả.</p>
+<h1 id="ii.-nội-dung-thực-hiện"><strong>II. Nội dung thực
+hiện</strong></h1>
+<ol type="1">
+<li><p>Tóm tắt một bài báo học thuật: “The Importance of Intercultural
+Communication in English Language Education”</p></li>
+<li><p>Giải thích khái niệm: “Intercultural Communication” - Giao tiếp
+liên văn hóa.</p></li>
+<li><p>Tạo bộ câu hỏi ôn tập: British Culture – Văn hóa Anh.</p></li>
+</ol>
+<h1 id="ii.-xây-dựng-prompt-và-bảng-so-sánh"><strong>II. XÂY DỰNG PROMPT
+VÀ BẢNG SO SÁNH</strong> </h1>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 13%"/>
+<col style="width: 10%"/>
+<col style="width: 50%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tác vụ</th>
+<th>Phiên bản</th>
+<th>Nội dung prompt</th>
+<th>Đánh giá kết quả đầu ra</th>
+</tr>
+<tr class="odd">
+<th>1. Tóm tắt tài liệu học thuật</th>
+<th>Cơ bản</th>
+<th>Hãy tóm tắt tài liệu về vai trò của giao tiếp liên văn hóa trong
+việc học tiếng Anh.</th>
+<th>Kết quả đưa ra được một số ý chính nhưng còn khá chung chung.
+ChatGPT chưa xác định rõ đối tượng người đọc, độ dài, cấu trúc và mục
+tiêu của bản tóm tắt. Một số ý được trình bày dàn trải, chưa phân biệt
+rõ mục tiêu, luận điểm và kết luận của tài liệu.</th>
+</tr>
+<tr class="header">
+<th></th>
+<th>Cải tiến</th>
+<th>Hãy tóm tắt tài liệu “The Role of Intercultural Communication in
+English Language Learning” bằng tiếng Việt, độ dài khoảng 250–300 từ.
+Bản tóm tắt cần nêu rõ: mục tiêu của tài liệu, các luận điểm chính, vai
+trò của năng lực giao tiếp liên văn hóa và kết luận. Không bổ sung thông
+tin không có trong tài liệu.</th>
+<th>Kết quả chi tiết và đúng trọng tâm hơn. Bản tóm tắt có độ dài phù
+hợp, trình bày được mục tiêu, luận điểm và kết luận. Tuy nhiên, nội dung
+vẫn chủ yếu ở dạng đoạn văn liên tục nên người đọc cần thêm thời gian để
+nhận diện từng ý quan trọng.</th>
+</tr>
+<tr class="odd">
+<th></th>
+<th>Nâng cao</th>
+<th>Đóng vai một giảng viên ngành Ngôn ngữ và Văn hóa Anh có kinh nghiệm
+hướng dẫn sinh viên đọc tài liệu học thuật. Hãy tóm tắt tài liệu “The
+Role of Intercultural Communication in English Language Learning” cho
+sinh viên năm nhất. Thực hiện theo các bước: 1. Xác định chủ đề và mục
+tiêu của tài liệu; 2. Tóm tắt ba đến năm luận điểm quan trọng; 3. Giải
+thích vai trò của giao tiếp liên văn hóa trong việc học tiếng Anh; 4.
+Nêu kết luận của tác giả. Trình bày bằng tiếng Việt, khoảng 300 từ, sử
+dụng tiêu đề nhỏ và gạch đầu dòng. Sau phần tóm tắt, liệt kê năm từ khóa
+tiếng Anh kèm nghĩa tiếng Việt. Chỉ sử dụng thông tin trong tài liệu,
+không tự suy diễn hoặc bổ sung dẫn chứng bên ngoài.</th>
+<th>Kết quả có chất lượng tốt nhất. Việc gán vai trò giảng viên giúp
+ChatGPT điều chỉnh cách diễn đạt phù hợp với sinh viên chuyên ngành. Nội
+dung được chia thành các phần rõ ràng, dễ theo dõi. Danh sách từ khóa
+tiếng Anh giúp sinh viên vừa hiểu nội dung vừa củng cố vốn từ học thuật.
+Ràng buộc không bổ sung thông tin bên ngoài cũng hạn chế hiện tượng AI
+tự tạo thông tin.</th>
+</tr>
+<tr class="header">
+<th>2. Giải thích khái niệm phức tạp</th>
+<th>Cơ bản</th>
+<th>Intercultural Communication là gì?</th>
+<th>Câu trả lời đúng về mặt khái niệm nhưng tương đối giống một định
+nghĩa trong từ điển. ChatGPT sử dụng một số thuật ngữ như giá trị văn
+hóa, hệ thống biểu tượng và chuẩn mực giao tiếp nhưng chưa giải thích cụ
+thể. Người mới học có thể hiểu khái quát nhưng khó vận dụng vào tình
+huống thực tế.</th>
+</tr>
+<tr class="odd">
+<th></th>
+<th>Cải tiến</th>
+<th>Hãy giải thích khái niệm Intercultural Communication bằng ngôn ngữ
+đơn giản cho sinh viên năm nhất ngành Ngôn ngữ và Văn hóa Anh. Trình bày
+định nghĩa, đặc điểm và một ví dụ giao tiếp giữa người Việt Nam và người
+Anh.</th>
+<th>Kết quả rõ ràng và gần gũi hơn. Ví dụ về sự khác biệt trong cách
+chào hỏi, giao tiếp bằng mắt hoặc cách từ chối giúp người học hình dung
+được ảnh hưởng của văn hóa đến giao tiếp. Tuy nhiên, phần giải thích
+chưa chỉ ra đầy đủ nguyên nhân dẫn đến hiểu lầm và cách khắc phục.</th>
+</tr>
+<tr class="header">
+<th></th>
+<th>Nâng cao</th>
+<th>Đóng vai giảng viên môn Giao tiếp liên văn hóa. Hãy giải thích khái
+niệm “Intercultural Communication” cho sinh viên năm nhất ngành Ngôn ngữ
+và Văn hóa Anh. Thực hiện theo cấu trúc sau: 1. Định nghĩa bằng ngôn ngữ
+đơn giản; 2. Phân biệt giao tiếp liên văn hóa với giao tiếp thông
+thường; 3. Phân tích các yếu tố ảnh hưởng gồm ngôn ngữ, cử chỉ, giá trị,
+định kiến và bối cảnh; 4. Đưa ra hai tình huống giữa người Việt Nam và
+người Anh; 5. Trong mỗi tình huống, chỉ ra nguyên nhân hiểu lầm và cách
+xử lý phù hợp; 6. Tổng hợp nội dung bằng bảng gồm các cột: yếu tố, biểu
+hiện, nguy cơ hiểu lầm và cách khắc phục. Cuối phần trả lời, tạo ba câu
+hỏi tự kiểm tra kèm đáp án ngắn. Không dùng thuật ngữ quá khó; nếu bắt
+buộc phải dùng, hãy giải thích ngay sau thuật ngữ.</th>
+<th>Kết quả toàn diện và có tính sư phạm cao. ChatGPT không chỉ đưa ra
+định nghĩa mà còn phân tích từng yếu tố ảnh hưởng đến giao tiếp. Các
+tình huống Việt – Anh giúp khái niệm trở nên thực tế. Bảng tổng hợp giúp
+người học dễ ghi nhớ, trong khi câu hỏi tự kiểm tra hỗ trợ đánh giá mức
+độ hiểu bài.</th>
+</tr>
+<tr class="odd">
+<th>3. Tạo bộ câu hỏi ôn tập</th>
+<th>Cơ bản</th>
+<th>Hãy tạo câu hỏi ôn tập về British Culture.</th>
+<th>ChatGPT tạo ra một số câu hỏi nhưng phạm vi chưa rõ ràng. Các câu
+hỏi chủ yếu ở mức ghi nhớ, chẳng hạn hỏi tên thủ đô, quốc kỳ hoặc các
+quốc gia thuộc Vương quốc Anh. Một số câu không có đáp án và chưa phân
+loại mức độ khó.</th>
+</tr>
+<tr class="header">
+<th></th>
+<th>Cải tiến</th>
+<th>Hãy tạo 10 câu hỏi ôn tập về British Culture cho sinh viên ngành
+Ngôn ngữ và Văn hóa Anh. Bao gồm câu hỏi trắc nghiệm và đúng/sai. Nội
+dung tập trung vào địa lý, chế độ chính trị, giáo dục, lễ hội và phong
+tục giao tiếp. Cung cấp đáp án sau mỗi câu.</th>
+<th>Kết quả phù hợp hơn với mục tiêu ôn tập. Câu hỏi bao quát được nhiều
+chủ đề và có đáp án. Tuy nhiên, phần lớn câu hỏi vẫn tập trung vào ghi
+nhớ kiến thức; chưa có nhiều câu yêu cầu so sánh, phân tích hay vận dụng
+vào tình huống giao tiếp.</th>
+</tr>
+<tr class="odd">
+<th></th>
+<th>Nâng cao</th>
+<th>Đóng vai giảng viên phụ trách học phần British Culture. Hãy thiết kế
+một bộ câu hỏi ôn tập cho sinh viên năm nhất ngành Ngôn ngữ và Văn hóa
+Anh. Bộ câu hỏi gồm 12 câu: 5 câu trắc nghiệm, 3 câu đúng/sai, 2 câu trả
+lời ngắn và 2 câu tình huống. Nội dung bao gồm: các quốc gia cấu thành
+Vương quốc Anh; sự khác biệt giữa England, Great Britain và the United
+Kingdom; chế độ quân chủ lập hiến; Quốc hội; giáo dục; lễ hội; nghi thức
+xếp hàng; giao tiếp lịch sự và tính riêng tư. Phân chia theo ba mức độ:
+nhận biết, thông hiểu và vận dụng. Với mỗi câu, cung cấp đáp án, giải
+thích ngắn và kiến thức cần ghi nhớ. Trình bày dưới dạng bảng gồm các
+cột: số thứ tự, dạng câu hỏi, mức độ, câu hỏi, đáp án và giải thích. Bảo
+đảm thông tin chính xác, tránh câu hỏi mơ hồ hoặc có nhiều đáp án
+đúng.</th>
+<th>Kết quả có cấu trúc hoàn chỉnh và phù hợp để sử dụng như một tài
+liệu ôn tập. Các dạng câu hỏi đa dạng, có sự phân hóa về mức độ nhận
+thức. Đặc biệt, câu hỏi tình huống giúp sinh viên vận dụng kiến thức văn
+hóa vào giao tiếp thực tế, thay vì chỉ ghi nhớ dữ kiện. Phần giải thích
+đáp án giúp người học hiểu nguyên nhân đúng hoặc sai.</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div>
+<h1 id="iv.-phân-tích"><strong>IV. Phân tích</strong></h1>
+<p>Qua quá trình thử nghiệm, có thể thấy rằng chất lượng phản hồi của
+ChatGPT tăng lên đáng kể khi prompt được thiết kế chi tiết và có cấu
+trúc. Prompt cơ bản chỉ cung cấp yêu cầu ngắn gọn nên AI trả lời ở mức
+tổng quát. Prompt cải tiến bổ sung thêm mục tiêu và định dạng đầu ra,
+giúp nội dung rõ ràng hơn. Trong khi đó, prompt nâng cao sử dụng các kỹ
+thuật Prompt Engineering như <strong>Role Prompting</strong>,
+<strong>Context Prompting</strong>, <strong>Output Formatting</strong>
+và <strong>Constraint Prompting</strong>, giúp AI hiểu rõ vai trò, đối
+tượng và mục tiêu của người dùng.</p>
+<h1 id="v.-nguyên-tắc-và-mẹo-viết-prompt-hiệu-quả"><strong>V. Nguyên tắc
+và mẹo viết Prompt hiệu quả</strong></h1>
+<p>Sau quá trình thực nghiệm, em rút ra một số nguyên tắc sau:</p>
+<ul>
+<li><p>Xác định rõ mục tiêu của prompt.</p></li>
+<li><p>Cung cấp đầy đủ ngữ cảnh.</p></li>
+<li><p>Xác định vai trò (Role Prompting).</p></li>
+<li><p>Quy định định dạng đầu ra.</p></li>
+<li><p>Nêu rõ đối tượng người đọc.</p></li>
+<li><p>Đưa ra các ràng buộc cần thiết.</p></li>
+<li><p>Nếu cần, bổ sung ví dụ (Few-shot Prompting).</p></li>
+<li><p>Luôn thử nghiệm và điều chỉnh prompt để đạt kết quả tối
+ưu.</p></li>
+</ul>
+<h1 id="vi.-kết-luận"><strong>VI. Kết luận</strong></h1>
+<p>Qua ba tác vụ học tập, có thể khẳng định rằng Prompt Engineering đóng
+vai trò quan trọng trong việc khai thác hiệu quả các mô hình AI như
+ChatGPT. Những prompt được xây dựng đầy đủ ngữ cảnh, có cấu trúc và định
+dạng rõ ràng giúp AI tạo ra kết quả chính xác, chi tiết và phù hợp với
+nhu cầu học tập của sinh viên ngành Ngôn ngữ và Văn hóa Anh. Vì vậy,
+việc rèn luyện kỹ năng viết prompt không chỉ nâng cao hiệu quả học tập
+mà còn là một năng lực cần thiết trong thời đại chuyển đổi số và ứng
+dụng trí tuệ nhân tạo.</p>
+<h1 id="vii.-minh-chứng"><strong>VII. Minh chứng</strong></h1>
+<ol type="1">
+<li><p><strong>Tóm tắt</strong></p></li>
+</ol>
+<ul>
+<li><p>Cơ bản</p></li>
+</ul>
+<blockquote>
+<p><img alt="Minh chứng trong Viết prompt hiệu quả cho các tác vụ học tập" class="evidence-shot" decoding="async" loading="lazy" src="assets/evidence/bai-3/media/image11.png"/></p>
+</blockquote>
+<ul>
+<li><p>Cải tiến<img alt="Minh chứng trong Viết prompt hiệu quả cho các tác vụ học tập" class="evidence-shot" decoding="async" loading="lazy" src="assets/evidence/bai-3/media/image7.png"/></p></li>
+<li><p>Nâng cao</p></li>
+</ul>
+<p><img alt="Minh chứng trong Viết prompt hiệu quả cho các tác vụ học tập" class="evidence-shot" decoding="async" loading="lazy" src="assets/evidence/bai-3/media/image5.png"/></p>
+<ol start="2" type="1">
+<li><p><strong>Giải thích khái niệm</strong></p></li>
+</ol>
+<ul>
+<li><p>Cơ bản</p></li>
+</ul>
+<p><img alt="Minh chứng trong Viết prompt hiệu quả cho các tác vụ học tập" class="evidence-shot" decoding="async" loading="lazy" src="assets/evidence/bai-3/media/image3.png"/></p>
+<ul>
+<li><p>Cải tiến</p></li>
+</ul>
+<p><img alt="Minh chứng trong Viết prompt hiệu quả cho các tác vụ học tập" class="evidence-shot" decoding="async" loading="lazy" src="assets/evidence/bai-3/media/image10.png"/></p>
+<ul>
+<li><p>Nâng cao</p></li>
+</ul>
+<p><img alt="Minh chứng trong Viết prompt hiệu quả cho các tác vụ học tập" class="evidence-shot" decoding="async" loading="lazy" src="assets/evidence/bai-3/media/image4.png"/></p>
+<ol start="3" type="1">
+<li><p><strong>Tạo bộ câu hỏi</strong></p></li>
+</ol>
+<ul>
+<li><p>Cơ bản</p></li>
+</ul>
+<p><img alt="Minh chứng trong Viết prompt hiệu quả cho các tác vụ học tập" class="evidence-shot" decoding="async" loading="lazy" src="assets/evidence/bai-3/media/image9.png"/></p>
+<ul>
+<li><p>Cải tiến</p></li>
+</ul>
+<p><img alt="Minh chứng trong Viết prompt hiệu quả cho các tác vụ học tập" class="evidence-shot" decoding="async" loading="lazy" src="assets/evidence/bai-3/media/image8.png"/></p>
+<ul>
+<li><p>Nâng cao</p></li>
+</ul>
+<p><img alt="Minh chứng trong Viết prompt hiệu quả cho các tác vụ học tập" class="evidence-shot" decoding="async" loading="lazy" src="assets/evidence/bai-3/media/image6.png"/></p>
+</article><aside aria-label="Không gian hình ảnh trang trí" class="article-decor decor-3"><img alt="Logo Đại học Ngoại ngữ – ĐHQGHN" class="decor-ulis" decoding="async" loading="lazy" src="assets/thumbs/ulis-logo.jpg"/><div class="decor-facts"><span>3 tác vụ học tập</span><span>Prompt cơ bản · cải tiến · nâng cao</span><span>British Culture</span></div><img alt="" aria-hidden="true" class="decor-object object-cut object-1" decoding="async" loading="lazy" src="assets/objects/coffee-note-cutout.png"/><img alt="" aria-hidden="true" class="decor-object object-wide object-2" decoding="async" loading="lazy" src="assets/objects/keyboard.jpg"/></aside>
+</div>
+<nav aria-label="Điều hướng bài tập" class="project-pagination"><a href="bai-2.html"><small>Bài trước</small><b>02 · Tìm kiếm và đánh giá thông tin học thuật</b></a><a href="bai-4.html"><small>Bài tiếp</small><b>04 · Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</b></a></nav>
+</main><footer class="site-footer" id="lien-he">
+<div><span class="footer-monogram">CL</span><div><b>Dương Thị Cẩm Ly</b><small>Portfolio học thuật cá nhân</small></div></div>
+<div class="footer-meta"><span>MSSV 25040842</span><span>Ngôn ngữ và Văn hóa Anh</span><a href="mailto:loanpham062019@gmail.com">loanpham062019@gmail.com</a></div>
+<div class="footer-school">Đại học Ngoại ngữ – ĐHQGHN<br/>Lớp VNU1001_E252056</div>
+</footer><script src="script.js"></script></body></html>
